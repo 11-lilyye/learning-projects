@@ -1,0 +1,16 @@
+{
+  "name": "daily-news-hub",
+  "version": "1.0.0",
+  "description": "每日更新：心理学、神经科学、计算机、社会、Web3、全球经济与全球局势资讯（中英同步）",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "rss-parser": "^3.13.0"
+  }
+}

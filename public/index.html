@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>每日资讯 | Daily News Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo" data-zh="每日资讯" data-en="Daily News Hub">每日资讯</h1>
+      <p class="tagline" data-zh="心理学 · 神经科学 · 计算机 · 社会 · Web3 · 全球经济 · 全球局势" data-en="Psychology · Neuroscience · CS · Society · Web3 · Economy · Global Affairs">心理学 · 神经科学 · 计算机 · 社会 · Web3 · 全球经济 · 全球局势</p>
+      <div class="header-actions">
+        <button type="button" class="btn btn-favorites" id="favoritesToggle" aria-label="Favorites">收藏夹</button>
+        <button type="button" class="btn btn-lang" id="langToggle" aria-label="Switch language">EN</button>
+        <button type="button" class="btn btn-refresh" id="refreshBtn" data-zh="刷新" data-en="Refresh">刷新</button>
+      </div>
+    </div>
+    <p class="updated" id="updatedAt" data-zh="更新于" data-en="Updated">更新于 —</p>
+  </header>
+
+  <nav class="category-nav" aria-label="Categories">
+    <div class="nav-inner" id="categoryNav"></div>
+  </nav>
+
+  <main class="main">
+    <section class="loading" id="loading">
+      <div class="spinner"></div>
+      <p data-zh="正在加载最新资讯…" data-en="Loading latest news…">正在加载最新资讯…</p>
+    </section>
+    <section class="content" id="content" hidden>
+      <div class="favorites-view" id="favoritesView" hidden>
+        <h2 class="favorites-title" id="favoritesTitle" data-zh="收藏夹" data-en="Favorites">收藏夹</h2>
+        <p class="favorites-empty" id="favoritesEmpty" data-zh="暂无收藏，非当日的文章可点击「收藏」保存到这里。" data-en="No favorites yet. You can save non-today articles by clicking 「Save」." hidden>暂无收藏，非当日的文章可点击「收藏」保存到这里。</p>
+        <ul class="news-list" id="favoritesList"></ul>
+      </div>
+      <div class="category-list" id="categoryList"></div>
+    </section>
+    <section class="error" id="error" hidden>
+      <p data-zh="加载失败，请稍后重试或点击刷新。" data-en="Failed to load. Please try again or click Refresh.">加载失败，请稍后重试或点击刷新。</p>
+      <p class="error-hint" id="errorHint" hidden aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-zh="资讯来源于各站 RSS，仅供阅读。每日更新。" data-en="News from RSS feeds. Updated daily.">资讯来源于各站 RSS，仅供阅读。每日更新。</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
